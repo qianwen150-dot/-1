@@ -1,4 +1,3 @@
-```javascript
 import { getContext, extension_settings } from "../../../extensions.js";
 import { sendMessageAsUser } from "../../../../script.js";
 
@@ -79,4 +78,3 @@ jQuery(async () => {
         startTimer();
     }
 });
-```

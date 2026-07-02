@@ -1,4 +1,3 @@
-```json
 {
     "display_name": "小克自动签到",
     "loading_order": 100,
@@ -11,4 +10,3 @@
     "homePage": "",
     "auto_update": true
 }
-```
